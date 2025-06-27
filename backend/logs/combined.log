@@ -1,0 +1,158 @@
+[2025-06-26T14:01:04.417Z] ERROR: ❌ SMTP Transporter Error {"error":"connect ECONNREFUSED ::1:465"}
+[2025-06-26T14:42:45.584Z] ERROR: ❌ SMTP Transporter Error {"error":"2C100000:error:0A00010B:SSL routines:ssl3_get_record:wrong version number:c:\\ws\\deps\\openssl\\openssl\\ssl\\record\\ssl3_record.c:355:\n"}
+[2025-06-26T14:43:32.887Z] ERROR: ❌ SMTP Transporter Error {"error":"28580000:error:0A00010B:SSL routines:ssl3_get_record:wrong version number:c:\\ws\\deps\\openssl\\openssl\\ssl\\record\\ssl3_record.c:355:\n"}
+[2025-06-26T14:43:45.976Z] ERROR: ❌ SMTP Transporter Error {"error":"D05C0000:error:0A00010B:SSL routines:ssl3_get_record:wrong version number:c:\\ws\\deps\\openssl\\openssl\\ssl\\record\\ssl3_record.c:355:\n"}
+[2025-06-26T14:45:26.156Z] INFO: ✅ SMTP Transporter ready {"status":true}
+[2025-06-26T14:50:13.207Z] INFO: ✅ SMTP Transporter ready {"status":true}
+[2025-06-26T15:43:59.071Z] INFO: [TRACK] [REGISTER] Request received {"name":"Ishita Verma","email":"ishita.verma@leetlab.dev","password":"L@bT!me_2025*Dev#"}
+[2025-06-26T15:43:59.079Z] INFO: [TRACK] [REGISTER] Validation failed [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "username"
+    ],
+    "message": "Required"
+  },
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "password"
+    ]
+  }
+] {"issues":[{"code":"invalid_type","expected":"string","received":"undefined","path":["username"],"message":"Required"},{"validation":"regex","code":"invalid_string","message":"Invalid","path":["password"]}],"name":"ZodError","stack":"ZodError: [\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"username\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"password\"\n    ]\n  }\n]\n    at get error (file:///D:/Courses/LeetLab/backend/node_modules/zod/dist/esm/v3/types.js:39:31)\n    at register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:78:52)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at csrfProtection (file:///D:/Courses/LeetLab/backend/src/routes/auth.routes.js:21:111)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-06-26T15:45:26.208Z] INFO: [TRACK] [REGISTER] Request received {"name":"Rishi Raj","email":"rishi.raj@example.com","password":"Secure@1234"}
+[2025-06-26T15:45:26.209Z] INFO: [TRACK] [REGISTER] Validation failed [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "username"
+    ],
+    "message": "Required"
+  }
+] {"issues":[{"code":"invalid_type","expected":"string","received":"undefined","path":["username"],"message":"Required"}],"name":"ZodError","stack":"ZodError: [\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"username\"\n    ],\n    \"message\": \"Required\"\n  }\n]\n    at get error (file:///D:/Courses/LeetLab/backend/node_modules/zod/dist/esm/v3/types.js:39:31)\n    at register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:78:52)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at csrfProtection (file:///D:/Courses/LeetLab/backend/src/routes/auth.routes.js:21:111)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-06-26T15:55:26.222Z] INFO: [TRACK] [REGISTER] Request received {"name":"Rishi Raj","username":"rishi_raj123","email":"rishiraj@example.com","password":"Rishi@2024"}
+[2025-06-26T15:55:28.351Z] INFO: [TRACK] [REGISTER] Request received {"name":"Rishi Raj","username":"rishi_raj123","email":"rishiraj@example.com","password":"Rishi@2024"}
+[2025-06-26T15:55:29.355Z] INFO: [TRACK] [REGISTER] Request received {"name":"Rishi Raj","username":"rishi_raj123","email":"rishiraj@example.com","password":"Rishi@2024"}
+[2025-06-26T15:55:30.544Z] ERROR: [REGISTER] Internal error 
+Invalid `prisma.user.findFirst()` invocation:
+
+
+Can't reach database server at `localhost:5432`
+
+Please make sure your database server is running at `localhost:5432`. {"clientVersion":"6.10.1","name":"PrismaClientInitializationError","stack":"PrismaClientInitializationError: \nInvalid `prisma.user.findFirst()` invocation:\n\n\nCan't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`.\n    at Zn.handleRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:7759)\n    at Zn.handleAndLogRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6784)\n    at Zn.request (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6491)\n    at async l (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:133:9778)\n    at async register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:82:26)"}
+[2025-06-26T15:55:30.564Z] ERROR: [REGISTER] Internal error 
+Invalid `prisma.user.findFirst()` invocation:
+
+
+Can't reach database server at `localhost:5432`
+
+Please make sure your database server is running at `localhost:5432`. {"clientVersion":"6.10.1","name":"PrismaClientInitializationError","stack":"PrismaClientInitializationError: \nInvalid `prisma.user.findFirst()` invocation:\n\n\nCan't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`.\n    at Zn.handleRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:7759)\n    at Zn.handleAndLogRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6784)\n    at Zn.request (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6491)\n    at async l (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:133:9778)\n    at async register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:82:26)"}
+[2025-06-26T15:55:30.570Z] ERROR: [REGISTER] Internal error 
+Invalid `prisma.user.findFirst()` invocation:
+
+
+Can't reach database server at `localhost:5432`
+
+Please make sure your database server is running at `localhost:5432`. {"clientVersion":"6.10.1","name":"PrismaClientInitializationError","stack":"PrismaClientInitializationError: \nInvalid `prisma.user.findFirst()` invocation:\n\n\nCan't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`.\n    at Zn.handleRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:7759)\n    at Zn.handleAndLogRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6784)\n    at Zn.request (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6491)\n    at async l (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:133:9778)\n    at async register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:82:26)"}
+[2025-06-26T15:56:22.980Z] INFO: ✅ SMTP Transporter ready {"status":true}
+[2025-06-26T15:57:20.895Z] INFO: [TRACK] [REGISTER] Request received {"name":"Rishi Raj","username":"rishi_raj123","email":"rishiraj@example.com","password":"Rishi@2024"}
+[2025-06-26T15:57:21.980Z] INFO: 📧 Email sent {"to":"rishiraj@example.com","subject":"Verify Your Email"}
+[2025-06-26T15:57:21.981Z] INFO: [TRACK] [REGISTER] Verification email sent {"userId":"99331d9d-6458-4d3c-aaa4-d8729d9427c5"}
+[2025-06-26T16:01:10.949Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:01:11.027Z] INFO: [TRACK] [VERIFY] Email verified successfully {"userId":"99331d9d-6458-4d3c-aaa4-d8729d9427c5"}
+[2025-06-26T16:01:11.034Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:01:11.040Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:01:37.910Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:01:37.923Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:01:52.356Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:01:52.364Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:01:52.382Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:01:52.395Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:01:53.017Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:01:53.030Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:01:53.044Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:01:53.070Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:11:31.071Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:11:31.189Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:11:31.194Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:11:31.206Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:15:06.637Z] INFO: [TRACK] [REGISTER] Request received {"name":"Sara Iqbal","username":"sara_iqb","email":"sara.iqbal@example.com","password":"Iqbal#123"}
+[2025-06-26T16:15:06.648Z] INFO: [TRACK] [REGISTER] Validation failed [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "password"
+    ]
+  }
+] {"issues":[{"validation":"regex","code":"invalid_string","message":"Invalid","path":["password"]}],"name":"ZodError","stack":"ZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"password\"\n    ]\n  }\n]\n    at get error (file:///D:/Courses/LeetLab/backend/node_modules/zod/dist/esm/v3/types.js:39:31)\n    at register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:78:52)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at csrfProtection (file:///D:/Courses/LeetLab/backend/src/routes/auth.routes.js:21:111)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-06-26T16:15:26.851Z] INFO: [TRACK] [REGISTER] Request received {"name":"Sara Iqbal","username":"sara_iqb01","email":"sara.iqbal@example.com","password":"Iqbal#123"}
+[2025-06-26T16:15:26.852Z] INFO: [TRACK] [REGISTER] Validation failed [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "password"
+    ]
+  }
+] {"issues":[{"validation":"regex","code":"invalid_string","message":"Invalid","path":["password"]}],"name":"ZodError","stack":"ZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"password\"\n    ]\n  }\n]\n    at get error (file:///D:/Courses/LeetLab/backend/node_modules/zod/dist/esm/v3/types.js:39:31)\n    at register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:78:52)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at csrfProtection (file:///D:/Courses/LeetLab/backend/src/routes/auth.routes.js:21:111)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-06-26T16:17:21.062Z] INFO: [TRACK] [REGISTER] Request received {"name":"Sara Iqbal","username":"sara_iqb01","email":"sara.iqbal@example.com","password":"Iqbal#123"}
+[2025-06-26T16:17:21.063Z] INFO: [TRACK] [REGISTER] Validation failed [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "password"
+    ]
+  }
+] {"issues":[{"validation":"regex","code":"invalid_string","message":"Invalid","path":["password"]}],"name":"ZodError","stack":"ZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"password\"\n    ]\n  }\n]\n    at get error (file:///D:/Courses/LeetLab/backend/node_modules/zod/dist/esm/v3/types.js:39:31)\n    at register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:78:52)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at csrfProtection (file:///D:/Courses/LeetLab/backend/src/routes/auth.routes.js:21:111)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-06-26T16:19:01.324Z] INFO: [TRACK] [REGISTER] Request received {"name":"Diya Sharma","username":"diya_21","email":"diya.sharma@example.com","password":"Diya#2024"}
+[2025-06-26T16:19:01.325Z] INFO: [TRACK] [REGISTER] Validation failed [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "password"
+    ]
+  }
+] {"issues":[{"validation":"regex","code":"invalid_string","message":"Invalid","path":["password"]}],"name":"ZodError","stack":"ZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"password\"\n    ]\n  }\n]\n    at get error (file:///D:/Courses/LeetLab/backend/node_modules/zod/dist/esm/v3/types.js:39:31)\n    at register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:78:52)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at csrfProtection (file:///D:/Courses/LeetLab/backend/src/routes/auth.routes.js:21:111)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-06-26T16:21:52.654Z] INFO: [TRACK] [REGISTER] Request received {"name":"Diya Sharma","username":"diya_21","email":"diya.sharma@example.com","password":"Diya#2024"}
+[2025-06-26T16:21:52.659Z] INFO: [TRACK] [REGISTER] Validation failed [
+  {
+    "validation": "regex",
+    "code": "invalid_string",
+    "message": "Invalid",
+    "path": [
+      "password"
+    ]
+  }
+] {"issues":[{"validation":"regex","code":"invalid_string","message":"Invalid","path":["password"]}],"name":"ZodError","stack":"ZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"password\"\n    ]\n  }\n]\n    at get error (file:///D:/Courses/LeetLab/backend/node_modules/zod/dist/esm/v3/types.js:39:31)\n    at register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:78:52)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at csrfProtection (file:///D:/Courses/LeetLab/backend/src/routes/auth.routes.js:21:111)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Courses\\LeetLab\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-06-26T16:23:37.166Z] INFO: [TRACK] [REGISTER] Request received {"name":"Aman Verma","username":"amanv_01","email":"aman.verma@example.com","password":"Aman@123"}
+[2025-06-26T16:23:38.305Z] INFO: 📧 Email sent {"to":"aman.verma@example.com","subject":"Verify Your Email"}
+[2025-06-26T16:23:38.307Z] INFO: [TRACK] [REGISTER] Verification email sent {"userId":"18e2b6ea-cf3a-4ee2-a40b-6816e542b503"}
+[2025-06-26T16:23:48.775Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:23:48.786Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:23:48.795Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"c165df3386828f42d00f791aeec1c2adaba9e04f6795289ecabb8f7fefeaab23"}
+[2025-06-26T16:23:48.824Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"6338dfe8ed1d75961137461ad6e8bd64e6719c0930fded8ac93c5c26e12d3b9a"}
+[2025-06-26T16:24:04.709Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"64ae9170aa6dee871dd58c854d338eb68b6488393392a3a3b673a61d6a0ec125"}
+[2025-06-26T16:24:04.785Z] INFO: [TRACK] [VERIFY] Email verified successfully {"userId":"18e2b6ea-cf3a-4ee2-a40b-6816e542b503"}
+[2025-06-26T16:24:04.789Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"64ae9170aa6dee871dd58c854d338eb68b6488393392a3a3b673a61d6a0ec125"}
+[2025-06-26T16:24:04.796Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"f6a7958775dff14f54b668ea84fa41314b93614e266c8b2cca7a464538ae8322"}
+[2025-06-26T16:28:37.454Z] INFO: ✅ SMTP Transporter ready {"status":true}
+[2025-06-26T16:29:56.896Z] INFO: [TRACK] [REGISTER] Request received {"name":"Sneha Kapoor","username":"snehakp","email":"sneha.kapoor@example.com","password":"Sneha!2024"}
+[2025-06-26T16:29:57.698Z] INFO: 📧 Email sent {"to":"sneha.kapoor@example.com","subject":"Verify Your Email"}
+[2025-06-26T16:29:57.700Z] INFO: [TRACK] [REGISTER] Verification email sent {"userId":"425f8da7-d4a2-4521-b9aa-5bfaf1c6a61d"}
+[2025-06-26T16:30:04.778Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"ae0667a45b992a85338985aa5dd81cb5b7fe83c1421a24a49186324fff5a6e9a"}
+[2025-06-26T16:30:04.810Z] INFO: [TRACK] [VERIFY] Email verified successfully {"userId":"425f8da7-d4a2-4521-b9aa-5bfaf1c6a61d"}
+[2025-06-26T16:30:04.823Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"ae0667a45b992a85338985aa5dd81cb5b7fe83c1421a24a49186324fff5a6e9a"}
+[2025-06-26T16:30:04.839Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"49368019db8d2f03a067f694065d0960f7134cdd60720c9f15e12f4d9102b72c"}

@@ -1,0 +1,25 @@
+[2025-06-26T14:01:04.417Z] ERROR: ❌ SMTP Transporter Error {"error":"connect ECONNREFUSED ::1:465"}
+[2025-06-26T14:42:45.584Z] ERROR: ❌ SMTP Transporter Error {"error":"2C100000:error:0A00010B:SSL routines:ssl3_get_record:wrong version number:c:\\ws\\deps\\openssl\\openssl\\ssl\\record\\ssl3_record.c:355:\n"}
+[2025-06-26T14:43:32.887Z] ERROR: ❌ SMTP Transporter Error {"error":"28580000:error:0A00010B:SSL routines:ssl3_get_record:wrong version number:c:\\ws\\deps\\openssl\\openssl\\ssl\\record\\ssl3_record.c:355:\n"}
+[2025-06-26T14:43:45.976Z] ERROR: ❌ SMTP Transporter Error {"error":"D05C0000:error:0A00010B:SSL routines:ssl3_get_record:wrong version number:c:\\ws\\deps\\openssl\\openssl\\ssl\\record\\ssl3_record.c:355:\n"}
+[2025-06-26T15:55:30.544Z] ERROR: [REGISTER] Internal error 
+Invalid `prisma.user.findFirst()` invocation:
+
+
+Can't reach database server at `localhost:5432`
+
+Please make sure your database server is running at `localhost:5432`. {"clientVersion":"6.10.1","name":"PrismaClientInitializationError","stack":"PrismaClientInitializationError: \nInvalid `prisma.user.findFirst()` invocation:\n\n\nCan't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`.\n    at Zn.handleRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:7759)\n    at Zn.handleAndLogRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6784)\n    at Zn.request (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6491)\n    at async l (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:133:9778)\n    at async register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:82:26)"}
+[2025-06-26T15:55:30.564Z] ERROR: [REGISTER] Internal error 
+Invalid `prisma.user.findFirst()` invocation:
+
+
+Can't reach database server at `localhost:5432`
+
+Please make sure your database server is running at `localhost:5432`. {"clientVersion":"6.10.1","name":"PrismaClientInitializationError","stack":"PrismaClientInitializationError: \nInvalid `prisma.user.findFirst()` invocation:\n\n\nCan't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`.\n    at Zn.handleRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:7759)\n    at Zn.handleAndLogRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6784)\n    at Zn.request (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6491)\n    at async l (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:133:9778)\n    at async register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:82:26)"}
+[2025-06-26T15:55:30.570Z] ERROR: [REGISTER] Internal error 
+Invalid `prisma.user.findFirst()` invocation:
+
+
+Can't reach database server at `localhost:5432`
+
+Please make sure your database server is running at `localhost:5432`. {"clientVersion":"6.10.1","name":"PrismaClientInitializationError","stack":"PrismaClientInitializationError: \nInvalid `prisma.user.findFirst()` invocation:\n\n\nCan't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`.\n    at Zn.handleRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:7759)\n    at Zn.handleAndLogRequestError (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6784)\n    at Zn.request (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:124:6491)\n    at async l (D:\\Courses\\LeetLab\\backend\\src\\generated\\prisma\\runtime\\library.js:133:9778)\n    at async register (file:///D:/Courses/LeetLab/backend/src/controllers/auth.controller.js:82:26)"}

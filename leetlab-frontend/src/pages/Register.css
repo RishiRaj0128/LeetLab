@@ -1,0 +1,139 @@
+/* Container */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #f0f4f8, #d9e2ec);
+  transition: background 0.3s ease;
+}
+
+.register-container.dark {
+  background: linear-gradient(to bottom right, #1a1a1a, #333);
+}
+
+/* Card */
+.form-card {
+  background-color: white;
+  padding: 2.5rem 3rem;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.08);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.register-container.dark .form-card {
+  background-color: #222;
+  color: #f0f0f0;
+}
+
+/* Heading */
+.form-card h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.register-container.dark .form-card h2 {
+  color: #f0f0f0;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #000;
+  transition: border-color 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.register-container.dark input {
+  background-color: #333;
+  color: #f0f0f0;
+  border: 1px solid #555;
+}
+
+/* Error below inputs */
+.input-error {
+  color: #e53935;
+  font-size: 0.85rem;
+  text-align: left;
+  margin-bottom: 0.5rem;
+}
+
+/* Validation banner */
+.validation-banner {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.validation-banner.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.validation-banner.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Password strength meter */
+.password-strength {
+  margin-top: -0.25rem;
+  font-size: 0.85rem;
+  color: #555;
+  text-align: left;
+}
+
+/* Dark mode strength text */
+.register-container.dark .password-strength {
+  color: #ccc;
+}
+
+/* Submit button */
+.register-btn {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  background-color: #007bff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Toggle dark/light mode button */
+.toggle-mode {
+  margin-bottom: 1rem;
+  border: none;
+  background: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #555;
+}
+
+.register-container.dark .toggle-mode {
+  color: #f0f0f0;
+}

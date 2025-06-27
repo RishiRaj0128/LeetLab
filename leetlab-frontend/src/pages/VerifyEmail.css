@@ -1,0 +1,104 @@
+.verify-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to bottom right, #f3f4f6, #e0e7ff);
+  padding: 1rem;
+}
+
+/* Loader Section */
+.loader-wrapper p,
+.success-wrapper p,
+.error-wrapper p {
+  margin-top: 10px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.loader-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loader {
+  border: 8px solid #e5e7eb;
+  border-top: 8px solid #4f46e5;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Success Section */
+.success-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #10b981;
+}
+
+.checkmark-circle {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.background {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #4f46e5;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.checkmark {
+  position: absolute;
+  left: 28px;
+  top: 45px;
+  height: 25px;
+  width: 50px;
+  border: solid #fff;
+  border-width: 0 6px 6px 0;
+  transform: rotate(45deg);
+  animation: draw-check 0.5s ease forwards;
+}
+
+@keyframes draw-check {
+  0% { width: 0; height: 0; opacity: 0; }
+  100% { width: 50px; height: 25px; opacity: 1; }
+}
+
+.success-wrapper h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+/* Error Section */
+.error-wrapper {
+  color: #dc2626;
+}
+
+.error-wrapper h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.error-wrapper p {
+  font-size: 1rem;
+}
