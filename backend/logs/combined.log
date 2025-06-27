@@ -156,3 +156,37 @@ Please make sure your database server is running at `localhost:5432`. {"clientVe
 [2025-06-26T16:30:04.810Z] INFO: [TRACK] [VERIFY] Email verified successfully {"userId":"425f8da7-d4a2-4521-b9aa-5bfaf1c6a61d"}
 [2025-06-26T16:30:04.823Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"ae0667a45b992a85338985aa5dd81cb5b7fe83c1421a24a49186324fff5a6e9a"}
 [2025-06-26T16:30:04.839Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"49368019db8d2f03a067f694065d0960f7134cdd60720c9f15e12f4d9102b72c"}
+[2025-06-27T02:54:24.958Z] ERROR: ❌ SMTP Transporter Error {"error":"connect ECONNREFUSED ::1:1025"}
+[2025-06-27T02:58:49.469Z] INFO: ✅ SMTP Transporter ready {"status":true}
+[2025-06-27T03:31:20.894Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:31:20.969Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:33:25.513Z] INFO: [TRACK] [REGISTER] Request received {"name":"Aryan Mishra","username":"aryanmishra_07","email":"aryan.mishra@leetlab.io","password":"Strong@1234"}
+[2025-06-27T03:33:28.486Z] INFO: 📧 Email sent {"to":"aryan.mishra@leetlab.io","subject":"Verify Your Email"}
+[2025-06-27T03:33:28.488Z] INFO: [TRACK] [REGISTER] Verification email sent {"userId":"0f63597f-a1e6-47b6-aacf-ed32461e43fa"}
+[2025-06-27T03:34:07.841Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"21f1f18ba718c17b14625ce7b8df9592c3d3de65434ec3b9709597125c43c3df"}
+[2025-06-27T03:34:07.849Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:34:07.862Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:34:07.938Z] INFO: [TRACK] [VERIFY] Email verified successfully {"userId":"0f63597f-a1e6-47b6-aacf-ed32461e43fa"}
+[2025-06-27T03:34:07.997Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"21f1f18ba718c17b14625ce7b8df9592c3d3de65434ec3b9709597125c43c3df"}
+[2025-06-27T03:34:08.019Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"c23767bb7b7737302c9ca66526d700dbd15a661e54c40db727215847e68392ac"}
+[2025-06-27T03:42:44.686Z] INFO: ✅ SMTP Transporter ready {"status":true}
+[2025-06-27T03:48:37.707Z] INFO: ✅ SMTP Transporter ready {"status":true}
+[2025-06-27T03:48:50.484Z] INFO: ✅ SMTP Transporter ready {"status":true}
+[2025-06-27T03:50:06.524Z] INFO: ✅ SMTP Transporter ready {"status":true}
+[2025-06-27T03:55:03.491Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:55:03.519Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:55:03.757Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:55:03.766Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:55:03.952Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:55:03.959Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:55:04.147Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:55:04.150Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:55:51.744Z] INFO: [TRACK] [REGISTER] Request received {"name":"Meera Joshi","username":"meera_js","email":"meera.joshi@leetlab.in","password":"Meera123!"}
+[2025-06-27T03:55:52.923Z] INFO: 📧 Email sent {"to":"meera.joshi@leetlab.in","subject":"Verify Your Email"}
+[2025-06-27T03:55:52.925Z] INFO: [TRACK] [REGISTER] Verification email sent {"userId":"9c085bfd-3cd0-48af-921f-9bdf1d10d25b"}
+[2025-06-27T03:56:02.389Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"9028a11bb1727a70e4250366ce399e8a79a7ea47be828533ba18abb26c3176eb"}
+[2025-06-27T03:56:02.396Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:56:02.402Z] INFO: [AUTH] No token provided 
+[2025-06-27T03:56:02.482Z] INFO: [TRACK] [VERIFY] Email verified successfully {"userId":"9c085bfd-3cd0-48af-921f-9bdf1d10d25b"}
+[2025-06-27T03:56:02.530Z] INFO: [TRACK] [VERIFY] Verifying email {"token":"9028a11bb1727a70e4250366ce399e8a79a7ea47be828533ba18abb26c3176eb"}
+[2025-06-27T03:56:02.541Z] INFO: [TRACK] [VERIFY] Invalid or expired token {"hashedToken":"4c601c73f93fe07817cc0b1e7f37866920c81ecf71677463d45856523522f612"}

@@ -1,4 +1,3 @@
-// Dashboard.jsx
 import React, { useEffect, useState, useContext } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -15,18 +14,26 @@ const Dashboard = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    axios
-      .get("/api/v1/auth/profile", { withCredentials: true })
-      .then((res) => {
-        setUser(res.data);
-        setLoading(false);
-        toast.success(`Welcome back, ${res.data.name}!`, { autoClose: 1500 });
-      })
-      .catch((err) => {
-        console.error(err);
+    const fetchProfile = async () => {
+      try {
+        const res = await axios.get("/api/v1/auth/me", { withCredentials: true });
+
+        if (res.data?.user) {
+          setUser(res.data.user);
+          toast.success(`Welcome back, ${res.data.user.name}!`, { autoClose: 1500 });
+        } else {
+          throw new Error("User data not found");
+        }
+      } catch (err) {
+        console.error("[DASHBOARD] Session error:", err.message);
         toast.error("Session expired. Please login again.");
-        navigate("/");
-      });
+        navigate("/login");
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchProfile();
   }, [navigate]);
 
   const handleLogout = async () => {
@@ -35,11 +42,13 @@ const Dashboard = () => {
       toast.info("Logged out successfully");
       navigate("/");
     } catch (error) {
+      console.error("[LOGOUT] Failed:", error);
       toast.error("Logout failed");
     }
   };
 
   if (loading) return <div className="loading">Loading your dashboard...</div>;
+  if (!user) return null;
 
   return (
     <div className={`dashboard-container ${darkMode ? "dark" : ""}`}>

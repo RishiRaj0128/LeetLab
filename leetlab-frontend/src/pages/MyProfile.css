@@ -1,0 +1,7 @@
+.profile-container {
+  padding: 3rem; display: flex; justify-content: center; background-color: #f1f5f9;
+}
+.profile-card {
+  padding: 2rem; border-radius: 12px; background: white; box-shadow: 0 4px 20px rgba(0,0,0,0.1); max-width: 500px; width: 100%; }
+.profile-card h2 { margin-bottom: 1.5rem; color: #1e293b; }
+.profile-card p { font-size: 1.1rem; color: #475569; margin-bottom: 0.6rem; }

@@ -1,0 +1,63 @@
+.verification-failed-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #e66465, #9198e5);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.failed-card {
+  background: white;
+  padding: 2.5rem 3rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  max-width: 420px;
+  width: 90%;
+  animation: fadeIn 0.8s ease;
+}
+
+.icon {
+  font-size: 3.5rem;
+  color: #dc2626;
+  margin-bottom: 1rem;
+}
+
+.failed-card h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.failed-card p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.failed-card button {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.failed-card button:hover {
+  background-color: #3730a3;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

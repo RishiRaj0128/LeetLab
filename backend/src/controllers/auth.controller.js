@@ -69,24 +69,45 @@ export const forgotPasswordLimiter = rateLimit({
 
 const track = (stage, info = {}) => logger.info(`[TRACK] ${stage}`, info);
 
-// ✅ Register
 export const register = async (req, res) => {
   track("[REGISTER] Request received", req.body);
+
   try {
+    // ✅ Validate input
     const parsed = registerSchema.safeParse(req.body);
     if (!parsed.success) {
-      track("[REGISTER] Validation failed", parsed.error);
-      return res.status(400).json({ message: "Validation failed", errors: parsed.error.errors });
+      track("[REGISTER] Validation failed", parsed.error.flatten());
+      return res.status(400).json({
+        message: "Validation failed",
+        errors: parsed.error.flatten(),
+      });
     }
+
     const { name, email, username, password } = parsed.data;
-    const existingUser = await db.user.findFirst({ where: { OR: [{ email }, { username }] } });
+
+    // ✅ Check if email or username already exists
+    const existingUser = await db.user.findFirst({
+      where: {
+        OR: [{ email }, { username }],
+      },
+    });
+
     if (existingUser) {
       track("[REGISTER] Email or username already exists", { email, username });
-      return res.status(400).json({ message: "User with this email or username already exists" });
+      return res.status(400).json({
+        message: "User with this email or username already exists",
+      });
     }
-    const hashedPassword = await bcrypt.hash(password, 12); // Stronger hash with increased salt rounds
+
+    // ✅ Hash the password
+    const hashedPassword = await bcrypt.hash(password, 12);
+
+    // ✅ Create email verification token
     const verificationToken = crypto.randomBytes(32).toString("hex");
     const hashedVerificationToken = hashToken(verificationToken);
+    const expiryDate = new Date(Date.now() + 60 * 60 * 1000); // 1 hour expiry
+
+    // ✅ Create user
     const user = await db.user.create({
       data: {
         name,
@@ -95,16 +116,20 @@ export const register = async (req, res) => {
         password: hashedPassword,
         role: userRole.USER,
         emailVerificationToken: hashedVerificationToken,
-        emailVerificationExpiry: new Date(Date.now() + 60 * 60 * 1000),
+        emailVerificationExpiry: expiryDate,
       },
     });
+
+    // ✅ Send verification email
     const verificationUrl = `${process.env.FRONTEND_URL}/verify/${verificationToken}`;
     await sendMail({
       email: user.email,
       subject: "Verify Your Email",
       mailGenContent: emailVerificationMailGenContent(user.username, verificationUrl),
     });
+
     track("[REGISTER] Verification email sent", { userId: user.id });
+
     res.status(201).json({
       success: true,
       message: "Registration successful. Please check your email to verify your account.",
@@ -115,7 +140,7 @@ export const register = async (req, res) => {
   }
 };
 
-// ✅ Login
+
 export const login = async (req, res) => {
   track("[LOGIN] Request received", req.body);
 
@@ -123,7 +148,10 @@ export const login = async (req, res) => {
     const parsed = loginSchema.safeParse(req.body);
     if (!parsed.success) {
       track("[LOGIN] Validation failed", parsed.error);
-      return res.status(400).json({ message: "Validation failed", errors: parsed.error.errors });
+      return res.status(400).json({
+        message: "Validation failed",
+        errors: parsed.error.errors,
+      });
     }
 
     const { email, password } = parsed.data;
@@ -145,13 +173,26 @@ export const login = async (req, res) => {
       return res.status(403).json({ message: "Please verify your email before logging in" });
     }
 
-    const token = generateJWT({ id: user.id });
+    const accessToken = generateJWT({ id: user.id });
 
-    res.cookie("token", token, {
+    const refreshToken = jwt.sign(
+      { id: user.id },
+      process.env.REFRESH_TOKEN_SECRET,
+      { expiresIn: "7d" }
+    );
+
+    res.cookie("token", accessToken, {
       httpOnly: true,
       secure: process.env.NODE_ENV !== "development",
-      sameSite: "Strict", // Optional: better CSRF protection
+      sameSite: "Strict",
       maxAge: 15 * 60 * 1000, // 15 minutes
+    });
+
+    res.cookie("refreshToken", refreshToken, {
+      httpOnly: true,
+      secure: process.env.NODE_ENV !== "development",
+      sameSite: "Strict",
+      maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days
     });
 
     track("[LOGIN] Successful login", { userId: user.id });
@@ -159,7 +200,7 @@ export const login = async (req, res) => {
     res.status(200).json({
       success: true,
       message: "Login successful",
-      token,
+      token: accessToken,
       user: {
         id: user.id,
         name: user.name,
@@ -174,17 +215,20 @@ export const login = async (req, res) => {
   }
 };
 
-// ✅ Verify User
+
 export const verifyUser = async (req, res) => {
   const { token } = req.params;
   track("[VERIFY] Verifying email", { token });
 
   try {
     const hashedToken = hashToken(token);
+
     const user = await db.user.findFirst({
       where: {
         emailVerificationToken: hashedToken,
-        emailVerificationExpiry: { gt: new Date() },
+        emailVerificationExpiry: {
+          gt: new Date(),
+        },
       },
     });
 
@@ -209,6 +253,7 @@ export const verifyUser = async (req, res) => {
     res.redirect(`${process.env.FRONTEND_URL}/error`);
   }
 };
+
 
 // ✅ Resend Verification Email
 export const resendVerificationEmail = async (req, res) => {

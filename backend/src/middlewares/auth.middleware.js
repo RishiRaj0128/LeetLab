@@ -20,7 +20,7 @@ export const protect = async (req, res, next) => {
       where: { id: decoded.id },
       select: {
         id: true,
-        fullname: true,
+        name: true, // ✅ changed from fullname to name
         username: true,
         email: true,
         role: true,
@@ -42,7 +42,7 @@ export const protect = async (req, res, next) => {
     track("[AUTH] User authenticated", { userId: user.id });
     next();
   } catch (error) {
-    track("[AUTH] Token error", error);
+    track("[AUTH] Token error", { message: error.message });
     return res.status(401).json({ message: "Unauthorized: Invalid or expired token" });
   }
 };
